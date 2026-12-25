@@ -1,0 +1,6 @@
+{
+  "name": "Mentor X — Student Learning & Notes Portal",
+  "description": "Interactive EdTech portal prototype for Mentor X featuring a Student Dashboard, structured Subject & Chapter Library, in-browser PDF.js Document Reader, Admin Document Management, Parent Progress Dashboard, and Free Demo Booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
